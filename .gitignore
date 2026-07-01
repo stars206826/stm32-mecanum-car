@@ -1,0 +1,30 @@
+# Keil uVision output and intermediate files
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.lst
+*.map
+*.dep
+*.lnp
+*.htm
+*.build_log.htm
+*.uvgui.*
+*.uvguix.*
+*.scvd
+*.dbgconf
+*.Bak
+*.bak
+
+# Keil output directories
+Listings/
+Objects/
+
+# VS Code directory (optional, but workspace databases should be ignored)
+.vscode/ipch/
+.vscode/.browse.VC.db
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/tasks.json
